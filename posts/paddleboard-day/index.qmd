@@ -8,6 +8,6 @@ image: thumbnail.jpg
 
 ## What happened
 
-Write about paddleboarding here.
+I used to paddleboard all the time but today I was a little nervous... I kept barking and jumping around!
 
 ![Captain Moku](thumbnail.jpg)
