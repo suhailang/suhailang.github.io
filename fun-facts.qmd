@@ -8,8 +8,8 @@ subtitle: "Moku by the numbers"
 | Category           | Detail                      |
 |:-------------------|:----------------------------|
 | Name               | Moku                        |
-| Breed              | Poi dog                     |
-| Coat               | Brindle                     |
+| Coat + Breed       | Brindle poi dog             |
+| Allergies          | Poultry!                    |
 | Home               | Oʻahu, Hawaiʻi              |
 | Favourite activity | Hiking anywhere with a view |
 | Favourite snack    | Whatever you're eating      |
