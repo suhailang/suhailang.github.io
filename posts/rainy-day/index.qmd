@@ -1,5 +1,5 @@
 ---
-title: "Rainy Day"
+title: "Rainy Day 🌧️"
 date: "2025-01-20"
 description: "Checking the stream after a big storm."
 categories: [walks]
