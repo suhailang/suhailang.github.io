@@ -8,7 +8,7 @@ image: thumbnail.jpg
 
 ## The climb
 
-Write about the hike here: how many steps, the weather, how Moku did.
+I had never hiked Koko Head stairs before but I made it up speedily! And honestly, I did a lot better than the humans, who were huffing and puffing...
 
 ![Halfway up and not impressed](thumbnail.jpg)
 
