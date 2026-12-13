@@ -8,7 +8,7 @@ subtitle: "Moku by the numbers"
 | Category            | Detail                          |
 |:--------------------|:--------------------------------|
 | Name                | Moku                            |
-| Breed               | [breed]                         |
+| Breed               | Poi dog                         |
 | Coat                | Brindle                         |
 | Home                | Oʻahu, Hawaiʻi                  |
 | Favourite activity  | Hiking anywhere with a view     |
