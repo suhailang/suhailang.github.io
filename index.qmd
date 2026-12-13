@@ -1,6 +1,6 @@
 ---
 title: "Moku"
-subtitle: "Trail scout · Professional napper · Very good dog"
+subtitle: "Mischief maker · Trail scout · Professional napper · Somewhat good dog"
 image: images/profile.jpg
 toc: false
 about:
