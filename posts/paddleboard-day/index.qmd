@@ -1,0 +1,13 @@
+---
+title: "First Time Paddleboarding"
+date: "2025-08-10"
+description: "Life jacket on, sea legs (mostly) found."
+categories: [water]
+image: thumbnail.jpg
+---
+
+## What happened
+
+Write about paddleboarding here.
+
+![Captain Moku](thumbnail.jpg)

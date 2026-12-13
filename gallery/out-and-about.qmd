@@ -1,0 +1,23 @@
+---
+title: "Out & About"
+subtitle: "Car rides and city strolls"
+lightbox: true
+---
+
+## Car rides
+
+::: {layout-ncol=2}
+![Are we there yet?](../images/out-car-closeup.jpg)
+
+![Window watcher](../images/out-window-watcher.jpg)
+
+![Backseat passenger](../images/out-backseat.jpg)
+
+![Co-pilot on the armrest](../images/out-armrest.jpg)
+:::
+
+::: {layout-ncol=2}
+![Dashboard nap](../images/out-dashboard-nap.jpg)
+
+![City lounging](../images/out-city-sidewalk.jpg)
+:::

@@ -1,0 +1,11 @@
+---
+title: "Moku's Diaries"
+subtitle: "Stories from Moku's adventures"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: grid
+  categories: true
+page-layout: full
+title-block-banner: true
+---

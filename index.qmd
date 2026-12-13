@@ -1,11 +1,38 @@
 ---
-title: "suhailang.github.io"
+title: "Moku"
+subtitle: "Trail scout · Professional napper · Very good dog"
+image: images/profile.jpg
+toc: false
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/YOURUSERNAME
 ---
 
-This is a Quarto website.
+## Aloha, I'm Moku! 🐶
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I'm a rescued brindle pup from Oʻahu. A doggy DNA test revealed that I am likely a mix of greyhound, rhodesian ridgeback, catahoula leopard dog, and pitbull. My favourite things are hiking with a view, naps in strange positions, and car rides with the window down.
 
-```{r}
-1 + 1
-```
+## Education
+
+**School of Hard Naps** \| Oʻahu\
+Advanced degree in sleeping upside down
+
+**Trail University** \| Koko Head\
+Certificate in stair climbing
+
+## Experience
+
+**Chief Snack Inspector** \| Home \| present
+
+**Hanauma Bay Lookout Supervisor** \| Oʻahu \| present
+
+::: callout-tip
+## Fun fact
+
+Moku can fall asleep in any position, including upside down with all four legs in the air.
+:::

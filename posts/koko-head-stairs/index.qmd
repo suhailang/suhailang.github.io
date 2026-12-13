@@ -1,0 +1,19 @@
+---
+title: "Conquering the Koko Head Stairs"
+date: "2025-06-01"
+description: "Moku takes on the old railway steps."
+categories: [hiking]
+image: thumbnail.jpg
+---
+
+## The climb
+
+Write about the hike here: how many steps, the weather, how Moku did.
+
+![Halfway up and not impressed](thumbnail.jpg)
+
+![The view back down](view-down.jpg)
+
+## A well-earned break
+
+![Squinting at the summit](break.jpg)

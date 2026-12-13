@@ -1,0 +1,35 @@
+---
+title: "Cozy Moku"
+subtitle: "Naps, blankets and questionable sleeping positions"
+lightbox: true
+---
+
+## Blanket season
+
+::: {layout-ncol=2}
+![Curled up tight](../images/cozy-curled-up.jpg)
+
+![Blanket burrito](../images/cozy-blanket-burrito.jpg)
+
+![The grin](../images/cozy-grin.jpg)
+
+![Floor flop](../images/cozy-floor-flop.jpg)
+:::
+
+## Upside down
+
+::: {layout-ncol=2}
+![Legs up](../images/cozy-upside-down.jpg)
+
+![Belly rubs, please](../images/cozy-belly-up.jpg)
+
+![Taking up the whole bed](../images/cozy-bed-sprawl.jpg)
+:::
+
+## Couch time with dad
+
+::: {layout-ncol=2}
+![Napping on dad](../images/cozy-nap-with-dad.jpg)
+
+![Half on, half off](../images/cozy-couch-with-dad.jpg)
+:::

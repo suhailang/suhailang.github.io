@@ -1,0 +1,15 @@
+---
+title: "Rainbow Walk"
+date: "2025-03-15"
+description: "Double the rainbows, double the fun."
+categories: [walks, family]
+image: thumbnail.jpg
+---
+
+## What happened
+
+Write about the walk here.
+
+![Posing under the rainbow](thumbnail.jpg)
+
+![Family photo](family.jpg)

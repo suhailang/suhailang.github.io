@@ -1,21 +1,34 @@
-project: output-dir: docs
+project:
   type: website
+  output-dir: docs
 
 website:
-  title: "suhailang.github.io"
+  title: "Moku's World"
+  favicon: images/favicon.png
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - text: Gallery          # drop-down menu
+        menu:
+          - href: gallery/hiking.qmd
+            text: Hiking Adventures
+          - href: gallery/cozy.qmd
+            text: Cozy Moku
+          - href: gallery/out-and-about.qmd
+            text: Out & About
+      - href: fun-facts.qmd
+        text: Fun Facts
+      - href: diaries.qmd
+        text: Moku's Diaries
+    right:
+      - icon: github
+        href: https://github.com/YOURUSERNAME/YOURUSERNAME.github.io
+  page-footer:
+    center: "Made with 🐾 and Quarto for STAT 545"
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: minty
     css: styles.css
     toc: true
-
-editor: visual
-

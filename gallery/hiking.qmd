@@ -1,0 +1,29 @@
+---
+title: "Hiking Adventures"
+subtitle: "Trails, lookouts and a lot of tongue"
+lightbox: true
+---
+
+## Hanauma Bay & Koko Head
+
+::: {layout-ncol=2}
+![Koko Head in the background](../images/hike-koko-head-view.jpg)
+
+![Checking out Hanauma Bay](../images/hike-hanauma-lookout.jpg)
+
+![A very close-up nose with a view](../images/hike-nose-closeup.jpg)
+
+![Surveying the bay from the ridge](../images/hike-hanauma-grass.jpg)
+:::
+
+## Trail days
+
+::: {layout-ncol=2}
+![Red dirt, big tongue](../images/hike-red-dirt-trail.jpg)
+
+![Forest trail check-in](../images/hike-forest-closeup.jpg)
+
+![The whole pack](../images/hike-pack-photo.jpg)
+
+![Leading the way with friends](../images/hike-trail-friends.jpg)
+:::

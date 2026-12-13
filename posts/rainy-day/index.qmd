@@ -1,0 +1,17 @@
+---
+title: "Rainy Day"
+date: "2025-01-20"
+description: "Checking the stream after a big storm."
+categories: [walks]
+image: thumbnail.jpg
+---
+
+## Stream check
+
+Write about the rainy day here.
+
+![Inspecting the stream](thumbnail.jpg)
+
+## After the walk
+
+![Towel time](towel.jpg)
