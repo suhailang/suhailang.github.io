@@ -8,7 +8,7 @@ image: thumbnail.jpg
 
 ## Stream check
 
-Write about the rainy day here.
+It's been storming a lot in Mānoa Valley, where we live. I hate getting wet but I don't mind the warm towels afterward!
 
 ![Inspecting the stream](thumbnail.jpg)
 
