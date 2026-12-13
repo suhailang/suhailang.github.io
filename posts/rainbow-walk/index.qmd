@@ -8,7 +8,7 @@ image: thumbnail.jpg
 
 ## What happened
 
-Write about the walk here.
+Dogs can see rainbows too!
 
 ![Posing under the rainbow](thumbnail.jpg)
 
