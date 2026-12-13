@@ -37,7 +37,7 @@ Certificate in stair climbing
 Moku can fall asleep in any position, including upside down with all four legs in the air.
 :::
 
-::: callout-tip
+::: callout-important
 ## Tagline
 
 She's sweet but a psycho
