@@ -5,21 +5,21 @@ subtitle: "Moku by the numbers"
 
 ## The stats
 
-| Category            | Detail                          |
-|:--------------------|:--------------------------------|
-| Name                | Moku                            |
-| Breed               | Poi dog                         |
-| Coat                | Brindle                         |
-| Home                | Oʻahu, Hawaiʻi                  |
-| Favourite activity  | Hiking anywhere with a view     |
-| Favourite snack     | Whatever you're eating          |
-| Signature move      | Sleeping upside down            |
+| Category           | Detail                      |
+|:-------------------|:----------------------------|
+| Name               | Moku                        |
+| Breed              | Poi dog                     |
+| Coat               | Brindle                     |
+| Home               | Oʻahu, Hawaiʻi              |
+| Favourite activity | Hiking anywhere with a view |
+| Favourite snack    | Whatever you're eating      |
+| Signature move     | Sleeping upside down        |
 
-: Moku's profile {.striped .hover tbl-colwidths="[40,60]"}
+: Moku's profile {.striped .hover tbl-colwidths="\[40,60\]"}
 
 ## Caught in the act
 
-::: {layout-ncol=3}
+::: {layout-ncol="3"}
 ![Stick inspector](images/fact-stick.jpg)
 
 ![Polite restaurant guest](images/fact-begging.jpg)
