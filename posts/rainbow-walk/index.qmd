@@ -1,5 +1,5 @@
 ---
-title: "Rainbow Walk"
+title: "Walks in the Rainbow State 🤙🌺"
 date: "2025-03-15"
 description: "Double the rainbows, double the fun."
 categories: [walks, family]
