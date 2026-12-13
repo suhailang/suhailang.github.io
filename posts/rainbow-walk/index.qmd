@@ -8,8 +8,8 @@ image: thumbnail.jpg
 
 ## What happened
 
-Dogs can see rainbows too!
+I love a good rainbow walk!
 
 ![Posing under the rainbow](thumbnail.jpg)
 
-![Family photo](family.jpg)
+![Family photo with my dad and sister](family.jpg)
