@@ -23,7 +23,7 @@ website:
         text: Moku's Diaries
     right:
       - icon: github
-        href: https://github.com/YOURUSERNAME/YOURUSERNAME.github.io
+        href: https://github.com/suhailang/suhailang.github.io
   page-footer:
     center: "Made with 🐾 and Quarto for STAT 545"
 
